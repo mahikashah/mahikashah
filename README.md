@@ -2,7 +2,7 @@
 I'm an aspiring Product Builder graduating from UC Merced in December 2026 with a B.S. in Computer Science & Engineering. I design end-to-end, then build it myself when I have to.
 
 - 🌱 Prev Product Management Extern @ BeReal (Via Extern)
-- 🌱 Prev Product Manager @ Hack Your Summer
+- 🌱 Prev Product Strategist @ Hack Your Summer
 - 🌱 Prev UX Engineer & Product Manager Intern @ GotGame
 - 🌱 Prev Fullstack Engineer Intern @ Owting
 
